@@ -1,0 +1,4 @@
+expenses.txt
+graphify-out/
+__pycache__/
+*.pyc
